@@ -2,7 +2,7 @@ Got it 👍 You’re basically asking for **system design quality attributes**, 
 
 ---
 
-### 1️⃣ **Scalability – Can users increase?**
+### 1️⃣ **Scalability – Can users increase?
 
 Scalability means the system can handle more users or traffic without breaking.
 A scalable app can grow from 100 users to 1 million users smoothly.
